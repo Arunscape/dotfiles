@@ -43,6 +43,8 @@ dev-dotnet/libgdiplus
 dev-embedded/arduino-cli
 dev-embedded/arduino-ide
 dev-embedded/openocd
+dev-embedded/segger-jlink-bin
+dev-embedded/zephyr-sdk-bin
 dev-haskell/hlint
 dev-java/openjdk-bin:17
 dev-java/openjdk:21
@@ -70,7 +72,6 @@ games-action/prismlauncher
 games-action/supertuxkart
 games-arcade/supertux
 games-emulation/RetroArch
-games-emulation/eden
 games-util/gamemode
 games-util/lutris
 games-util/steam-launcher
@@ -94,6 +95,7 @@ mail-client/thunderbird-bin
 media-fonts/monocraft
 media-fonts/noto-cjk
 media-gfx/blender-bin
+media-gfx/czkawka
 media-libs/mesa
 media-libs/noise-suppression-for-voice
 media-sound/ardour
@@ -102,6 +104,7 @@ media-sound/strawberry
 media-video/ffmpeg
 media-video/mpv
 net-analyzer/nmap
+net-dialup/tio
 net-firewall/nftables
 net-im/discord
 net-libs/nodejs

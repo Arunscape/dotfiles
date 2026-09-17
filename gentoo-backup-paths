@@ -22,6 +22,7 @@
 /var/lib/portage/world
 /etc/fstab
 /etc/modprobe.d/amdgpu.conf
+/etc/dhcpcd.conf
 
 # greetd display manager
 #/etc/pam.d/greetd
