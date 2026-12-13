@@ -48,5 +48,4 @@ vim.api.nvim_set_keymap("", "<leader>p", [["+p]], {
   silent = true
 })
 
-
-
+vim.opt.exrc = true

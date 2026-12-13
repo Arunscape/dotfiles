@@ -1,4 +1,4 @@
-container_url=codeberg.org/forgejo/forgejo:15-rootless
+container_url=codeberg.org/forgejo/forgejo:16-rootless
 data_path=/mnt/znas/server/forgejo/data
 conf_path=/mnt/znas/server/forgejo/conf
 web_port=3000

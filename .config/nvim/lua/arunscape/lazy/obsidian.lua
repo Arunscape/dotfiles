@@ -30,6 +30,9 @@ return {
         path = "~/Documents/Obsidian Vault",
       },
     },
+    picker = {
+      name = "telescope.nvim"
+    },
 
     -- see below for full list of options 👇
   },

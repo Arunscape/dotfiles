@@ -1,0 +1,8 @@
+--- a/src/fs/bcachefs/util/async_exec.rs
++++ b/src/fs/bcachefs/util/async_exec.rs
+@@ -185,7 +185,7 @@
+ #[cfg(kernel)]
+ pub fn system_unbound() -> &'static kernel::workqueue::Queue {
+-    kernel::workqueue::system_unbound()
++    kernel::workqueue::system_dfl()
+ }

@@ -1,0 +1,10 @@
+--- a/util/fusermount.c
++++ b/util/fusermount.c
+@@ -1051,6 +1051,7 @@
+ 		0x24051905 /* UBIFS_SUPER_MAGIC */,
+ 		0x58465342 /* XFS_SB_MAGIC */,
+ 		0x2FC12FC1 /* ZFS_SUPER_MAGIC */,
++		0xca451a4e /* BCACHEFS_STATFS_MAGIC */,
+ 	};
+ 	for (i = 0; i < sizeof(f_type_whitelist)/sizeof(f_type_whitelist[0]); i++) {
+ 		if (f_type_whitelist[i] == fs_buf.f_type)

@@ -1,0 +1,3 @@
+sys-kernel/zen-sources #symlink
+# required by =llvm-core/llvm-23.1.5[-abi_x86_32] (argument)
+>=llvm-core/llvm-23.1.5 -abi_x86_32

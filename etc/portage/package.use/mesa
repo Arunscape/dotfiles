@@ -1,5 +1,6 @@
-media-libs/mesa opencl vulkan wayland lm-sensors vaapi -nouveau -llvm_slot_21 llvm_slot_22
+media-libs/mesa vulkan wayland lm-sensors vaapi -nouveau -rusticl
 # https://wiki.gentoo.org/wiki/OpenCL#Mesa_.28rusticl.29
 sys-apps/lm-sensors abi_x86_32
+media-libs/libdisplay-info abi_x86_32 abi_x86_64
 # move llvm-core/libclc llvm-runtimes/libclc
 llvm-runtimes/libclc spirv
